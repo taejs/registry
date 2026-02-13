@@ -359,6 +359,45 @@
       "updated": "2026-02-12"
     },
     {
+      "name": "friends",
+      "display_name": "Friends",
+      "version": "1.0.0",
+      "description": "Friends main cast sound pack for coding events.",
+      "author": {
+        "name": "taejs",
+        "github": "taejs"
+      },
+      "trust_tier": "community",
+      "categories": [
+        "input.required",
+        "resource.limit",
+        "session.start",
+        "task.acknowledge",
+        "task.complete",
+        "task.error",
+        "user.spam"
+      ],
+      "language": "en",
+      "license": "CC-BY-NC-4.0",
+      "sound_count": 29,
+      "total_size_bytes": 4052523,
+      "source_repo": "taejs/openpeon-friends",
+      "source_ref": "v1.0.0",
+      "source_path": ".",
+      "manifest_sha256": "00acb8bf49685dd5f568fe17b1a1fe5f928e24482cb855bcbb34ad935aa7f587",
+      "tags": [
+        "tv",
+        "sitcom",
+        "friends"
+      ],
+      "preview_sounds": [
+        "joey__how_you_doin.mp3",
+        "monica__welcome_to_the_real_world.mp3"
+      ],
+      "added": "2026-02-13",
+      "updated": "2026-02-13"
+    },
+    {
       "name": "glados",
       "display_name": "GLaDOS (Portal)",
       "version": "1.0.0",
@@ -595,9 +634,9 @@
     },
     {
       "name": "peasant_cz",
-      "display_name": "Lidsk\u00fd roln\u00edk (CZ)",
+      "display_name": "Lidský rolník (CZ)",
       "version": "1.0.0",
-      "description": "Lidsk\u00fd roln\u00edk (CZ) sound pack from Warcraft III",
+      "description": "Lidský rolník (CZ) sound pack from Warcraft III",
       "author": {
         "name": "vojtabiberle",
         "github": "vojtabiberle"
@@ -795,9 +834,9 @@
     },
     {
       "name": "peon_cz",
-      "display_name": "Or\u010d\u00ed pe\u00f3n (CZ)",
+      "display_name": "Orčí peón (CZ)",
       "version": "1.0.0",
-      "description": "Or\u010d\u00ed pe\u00f3n (CZ) sound pack from Warcraft III",
+      "description": "Orčí peón (CZ) sound pack from Warcraft III",
       "author": {
         "name": "vojtabiberle",
         "github": "vojtabiberle"
