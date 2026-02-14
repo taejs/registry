@@ -479,6 +479,45 @@
       "updated": "2026-02-12"
     },
     {
+      "name": "friends",
+      "display_name": "Friends",
+      "version": "1.0.0",
+      "description": "Friends main cast sound pack for coding events.",
+      "author": {
+        "name": "taejs",
+        "github": "taejs"
+      },
+      "trust_tier": "community",
+      "categories": [
+        "input.required",
+        "resource.limit",
+        "session.start",
+        "task.acknowledge",
+        "task.complete",
+        "task.error",
+        "user.spam"
+      ],
+      "language": "en",
+      "license": "CC-BY-NC-4.0",
+      "sound_count": 7,
+      "total_size_bytes": 771822,
+      "source_repo": "taejs/openpeon-friends",
+      "source_ref": "v1.0.0",
+      "source_path": ".",
+      "manifest_sha256": "b1add85bb9bb53ac2dc6dd1f2f0f8b2b645f0c8cc05d0a164d0fc9117ae1af15",
+      "tags": [
+        "tv",
+        "sitcom",
+        "friends"
+      ],
+      "preview_sounds": [
+        "joey__how_you_doin.mp3",
+        "ross__we_were_on_a_break.mp3"
+      ],
+      "added": "2026-02-14",
+      "updated": "2026-02-14"
+    },
+    {
       "name": "glados",
       "display_name": "GLaDOS (Portal)",
       "version": "1.0.0",
