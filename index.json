@@ -379,12 +379,12 @@
       ],
       "language": "en",
       "license": "CC-BY-NC-4.0",
-      "sound_count": 29,
-      "total_size_bytes": 4052523,
+      "sound_count": 7,
+      "total_size_bytes": 771822,
       "source_repo": "taejs/openpeon-friends",
       "source_ref": "v1.0.0",
       "source_path": ".",
-      "manifest_sha256": "00acb8bf49685dd5f568fe17b1a1fe5f928e24482cb855bcbb34ad935aa7f587",
+      "manifest_sha256": "b1add85bb9bb53ac2dc6dd1f2f0f8b2b645f0c8cc05d0a164d0fc9117ae1af15",
       "tags": [
         "tv",
         "sitcom",
@@ -392,10 +392,10 @@
       ],
       "preview_sounds": [
         "joey__how_you_doin.mp3",
-        "monica__welcome_to_the_real_world.mp3"
+        "ross__we_were_on_a_break.mp3"
       ],
-      "added": "2026-02-13",
-      "updated": "2026-02-13"
+      "added": "2026-02-14",
+      "updated": "2026-02-14"
     },
     {
       "name": "glados",
@@ -634,9 +634,9 @@
     },
     {
       "name": "peasant_cz",
-      "display_name": "Lidský rolník (CZ)",
+      "display_name": "Lidsk\u00fd roln\u00edk (CZ)",
       "version": "1.0.0",
-      "description": "Lidský rolník (CZ) sound pack from Warcraft III",
+      "description": "Lidsk\u00fd roln\u00edk (CZ) sound pack from Warcraft III",
       "author": {
         "name": "vojtabiberle",
         "github": "vojtabiberle"
@@ -834,9 +834,9 @@
     },
     {
       "name": "peon_cz",
-      "display_name": "Orčí peón (CZ)",
+      "display_name": "Or\u010d\u00ed pe\u00f3n (CZ)",
       "version": "1.0.0",
-      "description": "Orčí peón (CZ) sound pack from Warcraft III",
+      "description": "Or\u010d\u00ed pe\u00f3n (CZ) sound pack from Warcraft III",
       "author": {
         "name": "vojtabiberle",
         "github": "vojtabiberle"
